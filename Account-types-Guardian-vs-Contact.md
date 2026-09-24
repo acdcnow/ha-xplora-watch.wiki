@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page mirrors [`docs/account-types.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/account-types.md) from the repository at **v2.0.0**.
+> This page mirrors [`docs/account-types.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/account-types.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
 
 # Account types: Guardian vs. Contact

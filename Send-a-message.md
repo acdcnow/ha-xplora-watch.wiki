@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page mirrors [`docs/send-message.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/send-message.md) from the repository at **v2.0.0**.
+> This page mirrors [`docs/send-message.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/send-message.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
 
 # Send a message

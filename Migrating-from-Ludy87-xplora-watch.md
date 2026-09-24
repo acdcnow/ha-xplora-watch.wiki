@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page mirrors [`docs/migrating-from-ludy87.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/migrating-from-ludy87.md) from the repository at **v2.0.0**.
+> This page mirrors [`docs/migrating-from-ludy87.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/migrating-from-ludy87.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
 
 # Migrating from the original Ludy87/xplora_watch integration

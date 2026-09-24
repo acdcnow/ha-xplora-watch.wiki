@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page mirrors [`docs/polling.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/polling.md) from the repository at **v2.0.0**.
+> This page mirrors [`docs/polling.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/polling.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
 
 # Update interval (polling)

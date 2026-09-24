@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page mirrors [`docs/dashboard-cards.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/dashboard-cards.md) from the repository at **v2.0.0**.
+> This page mirrors [`docs/dashboard-cards.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/dashboard-cards.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
 
 # Dashboard cards

@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page mirrors [`docs/ban-defense.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/ban-defense.md) from the repository at **v2.0.0**.
+> This page mirrors [`docs/ban-defense.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/ban-defense.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
 
 # Why this fork exists: the ban problem and solution

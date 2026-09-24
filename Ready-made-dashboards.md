@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page mirrors [`docs/dashboards.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/dashboards.md) from the repository at **v2.0.0**.
+> This page mirrors [`docs/dashboards.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/dashboards.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
 
 # Ready-made dashboards
