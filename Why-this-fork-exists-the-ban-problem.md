@@ -1,6 +1,7 @@
 > [!NOTE]
 > This page mirrors [`docs/ban-defense.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/ban-defense.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
+> Regenerate with `python scripts/mirror_wiki.py`.
 
 # Why this fork exists: the ban problem and solution
 

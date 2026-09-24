@@ -1,6 +1,7 @@
 > [!NOTE]
 > This page mirrors [`docs/dashboards.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/dashboards.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
+> Regenerate with `python scripts/mirror_wiki.py`.
 
 # Ready-made dashboards
 
@@ -26,7 +27,7 @@ GitHub) is always the latest.
 | ---- | ------------ |
 | [`xplora-watch-dashboard.yaml`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/custom_components/xplora_watch/dashboards/xplora-watch-dashboard.yaml) | A complete dashboard for one child: **Overview**, **Map**, **Alarms & silence**, **Chat**, **Controls**. |
 | [`family-overview.yaml`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/custom_components/xplora_watch/dashboards/family-overview.yaml) | One view with a card per child, in a grid — for several watches. |
-| [`watch-controls.yaml`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/custom_components/xplora_watch/dashboards/watch-controls.yaml) | One view with the action buttons and status entities. |
+| [`watch-controls.yaml`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/custom_components/xplora_watch/dashboards/watch-controls.yaml) | One view with the action buttons, the live-follow toggle and status entities. |
 
 ## Pasting one
 
@@ -60,6 +61,7 @@ sensor.xplora_<child>_watch_alarms_<account>     # alarms
 sensor.xplora_<child>_watch_silents_<account>    # silent times
 sensor.xplora_<child>_watch_message_<account>    # chat
 button.xplora_<child>_watch_update_<account>     # controls
+switch.xplora_<child>_watch_live_follow_<account> # live-follow toggle
 ```
 
 `<child>` is the child's name and `<account>` the account alias you chose during setup (e.g. `mom`),

@@ -1,6 +1,7 @@
 > [!NOTE]
 > This page mirrors [`docs/demo-mode.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/demo-mode.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
+> Regenerate with `python scripts/mirror_wiki.py`.
 
 # Try it without a watch (demo mode)
 

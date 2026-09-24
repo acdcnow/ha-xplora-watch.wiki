@@ -1,6 +1,7 @@
 > [!NOTE]
 > This page mirrors [`docs/dashboard-cards.md`](https://raw.githubusercontent.com/acdcnow/ha-xplora-watch/main/docs/dashboard-cards.md) from the repository at **v2.0.0**.
 > The repository copy is the source of truth; if the two disagree, the repository wins.
+> Regenerate with `python scripts/mirror_wiki.py`.
 
 # Dashboard cards
 
